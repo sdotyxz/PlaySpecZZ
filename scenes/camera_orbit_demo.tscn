@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://demo_camera_orbit"]
+
+[ext_resource type="Script" path="res://scripts/rotating_cube.gd" id="1_cube"]
+[ext_resource type="Script" path="res://scripts/orbit_camera.gd" id="2_camera"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_cube"]
+size = Vector3(2, 2, 2)
+
+[node name="CameraOrbitDemo" type="Node3D"]
+
+[node name="立方体" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_cube")
+script = ExtResource("1_cube")
+
+[node name="相机" type="Camera3D" parent="."]
+projection = 1
+size = 10.0
+script = ExtResource("2_camera")
+
+[node name="灯光" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.707107, -0.5, 0.5, 0, 0.707107, 0.707107, -0.707107, -0.5, 0.5, 10, 10, 10)
+shadow_enabled = true

@@ -1,0 +1,17 @@
+; Engine Configuration File.
+; Godot version: 4.6.stable
+; Info for this project
+;
+
+[application]
+
+config/name="PlaySpecZZ"
+config/features=PackedStringArray("4.6", "Forward Plus")
+config/icon="res://icon.svg"
+run/main_scene="res://scenes/camera_orbit_demo.tscn"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/resizable=false
